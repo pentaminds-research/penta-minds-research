@@ -103,72 +103,63 @@
       <div class="orange-divider">
       </div>
       
-      <section class="section" id="areas" style="background:white">
+      <section class="section" id="areas" style="background:white" aria-labelledby="pm-areas-title">
         <div class="container">
-          <div class="reveal">
-            <h2 class="section-title">Research Areas</h2>
-            <span class="orange-rule">
-            </span>
+          <div class="reveal pm-areas-head">
+            <h2 class="section-title" id="pm-areas-title">Research Areas</h2>
+            <span class="orange-rule" aria-hidden="true"></span>
+            <p class="subtitle">Five focus areas define the questions the Council studies and the knowledge it builds.</p>
           </div>
-          <div class="cards-3">
-            <article class="info-card reveal">
-              <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-                  <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/>
-                </svg>
-              </span>
-              <h3>Education</h3>
-            <p>Investigating how AI is changing teaching, learning, assessment, knowledge creation, and educational institutions.</p>
-            </article>
-            <article class="info-card reveal">
-              <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
-                  <circle cx="12" cy="12" r="4"/>
-                </svg>
-              </span>
+
+          <ul class="pm-areas-grid">
+            <li class="pm-area-card reveal" id="area-technology-innovation">
+              <div class="pm-area-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+              </div>
+              <h3>Technology &amp; Innovation</h3>
+              <p class="pm-area-tagline">Studying emerging AI systems and how they are built, adopted and applied.</p>
+              <p class="pm-area-scope">Examines new developments in AI and emerging technologies, their capabilities and limits, and the research questions they raise for institutions and society. The aim is to separate real progress from hype and identify where evidence is needed.</p>
+            </li>
+
+            <li class="pm-area-card reveal" id="area-literacy-accessibility">
+              <div class="pm-area-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>
+              </div>
               <h3>Literacy &amp; Accessibility</h3>
-            <p>Making complex AI concepts understandable, practical, accessible, and contextually relevant.</p>
-            </article>
-            <article class="info-card reveal">
-              <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="6" cy="6" r="3"/>
-                  <circle cx="18" cy="6" r="3"/>
-                  <circle cx="12" cy="18" r="3"/>
-                  <path d="M8.6 7.5h6.8M7.4 8.7l3.2 6.6M16.6 8.7l-3.2 6.6"/>
-                </svg>
-              </span>
+              <p class="pm-area-tagline">Making AI understandable, practical and open to everyone.</p>
+              <p class="pm-area-scope">Researches how people build AI competence and where gaps in access, language and context leave them behind. The findings feed into open, practical resources such as the Ground-Up AI Literacy Toolkit.</p>
+            </li>
+
+            <li class="pm-area-card reveal" id="area-educational-innovation">
+              <div class="pm-area-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5zM6 12v5c3 2 9 2 12 0v-5M22 10v6"/></svg>
+              </div>
+              <h3>Educational Innovation</h3>
+              <p class="pm-area-tagline">Investigating how AI is changing teaching, learning and assessment.</p>
+              <p class="pm-area-scope">Studies how students and faculty learn, use and adapt to AI, both inside and outside formal curricula. It focuses on informal learning and on how institutions can respond with evidence-based practice.</p>
+            </li>
+
+            <li class="pm-area-card reveal" id="area-governance">
+              <div class="pm-area-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-7 10 7z"/></svg>
+              </div>
               <h3>Governance</h3>
-              <p>Examining institutional design, policy, accountability, and societal adaptation around AI.</p>
-            </article>
-            <article class="info-card reveal" id="ca">
-              <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="6" cy="6" r="3"/>
-                  <circle cx="18" cy="6" r="3"/>
-                  <circle cx="12" cy="18" r="3"/>
-                  <path d="M8.6 7.5h6.8M7.4 8.7l3.2 6.6M16.6 8.7l-3.2 6.6"/>
-                </svg>
-              </span>
+              <p class="pm-area-tagline">Examining the policies and institutional structures around AI.</p>
+              <p class="pm-area-scope">Analyses how institutions, regulators and communities set rules, define accountability and adapt to AI. The work covers institutional design, policy frameworks and the practical oversight of AI in use.</p>
+            </li>
+
+            <li class="pm-area-card reveal" id="area-ethics-responsibility">
+              <div class="pm-area-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>
+              </div>
               <h3>Ethics &amp; Responsibility</h3>
-            <p>Researching responsible AI development and adoption across its full lifecycle.</p>
-            </article>
-            <article class="info-card reveal" id="ca">
-              <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="6" cy="6" r="3"/>
-                  <circle cx="18" cy="6" r="3"/>
-                  <circle cx="12" cy="18" r="3"/>
-                  <path d="M8.6 7.5h6.8M7.4 8.7l3.2 6.6M16.6 8.7l-3.2 6.6"/>
-                </svg>
-              </span>
-              <h3>Emerging Technologies</h3><p>Identifying emerging developments that raise meaningful research questions for AI and society.</p>
-            </article>
-          </div>
+              <p class="pm-area-tagline">Researching responsible, safe and human-centred AI.</p>
+              <p class="pm-area-scope">Looks at fairness, transparency, safety, accountability and human impact across the full lifecycle of AI, from development to adoption. It treats responsibility as a research question that needs evidence, not just a principle.</p>
+            </li>
+          </ul>
         </div>
       </section>
+      
   <section class="section projects-section" id="projects">
         <div class="container">
           <div class="reveal">
