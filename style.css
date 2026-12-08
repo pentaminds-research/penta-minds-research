@@ -1038,6 +1038,18 @@
   background-color: #ff6b00;
   box-shadow: 0 0 8px #ff6b00;
   animation: livePulse 1.5s ease-in-out infinite;
+  animation:blink 1.5s infinite ease-in-out;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 2;
+    box-shadow: 0 0 8px #ff6b00;
+  }
+  50% {
+    opacity: 0.2;
+    box-shadow: 0 0 8px #ff6b00;
+  }
 }
 
 @keyframes livePulse {
@@ -1151,7 +1163,7 @@
     transform: none;
   }
 }
-```[cite: 4, 5, 6]
+/* ```[cite: 4, 5, 6] */
 
 
 /* =========================================================
